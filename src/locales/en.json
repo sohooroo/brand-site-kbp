@@ -1,0 +1,90 @@
+
+{
+    "common": {
+        "prev": "Previous slide",
+        "next": "Next slide",
+        "pause": "Pause",
+        "play": "Play"
+    },
+    "header": {
+        "menus": ["Brand", "Our Work", "Pattern", "Collaboration", "View More", "Store"]
+    },
+    "hero": {
+        "slides": [
+            {
+                "title": ["Refresh everyday life with patterns,", "Bring color to your space with your own style"],
+                "desc": "Add a special touch to everyday life with design fabrics created for those who love patterns."
+            },
+            {
+                "title": ["Inspiring the joy of creating,", "KBP Fabrics"],
+                "desc": "Create something of your own with original fabrics and a variety of materials for your creative projects."
+            },
+            {
+                "title": ["Experience patterns firsthand", "and discover new inspiration for everyday life"],
+                "desc": "Explore Kittybunnypony's distinctive designs and diverse fabric collections in our offline stores."
+            }
+        ]
+    },
+    "brand": {
+        "title": "A Sense of Patterns Since 2008",
+        "desc": [
+            "Since 2008, Kittybunnypony has been presenting original designs and distinctive colors for those who love patterns.",
+            "The joy that begins with a single pattern extends beyond fabrics into a diverse range of lifestyle products."
+        ]
+    },
+    "work": {
+        "title": "Our Work",
+        "items": [
+            {
+                "name": "Pattern",
+                "desc": "Discover Kittybunnypony's distinctive collection of original patterns."
+            },
+            {
+                "name": "Products",
+                "desc": "Explore a diverse range of products by Kittybunnypony."
+            },
+            {
+                "name": "Fabrics",
+                "desc": "At KBP Fabrics, we offer original fabrics and a variety of materials and accessories for your sewing and crafting projects."
+            },
+            {
+                "name": "Pop-up Store",
+                "desc": "Discover special Kittybunnypony spaces in cities around the world."
+            }
+        ]
+    },
+    "pattern": {
+        "title": "Original Patterns",
+        "items": ["RHODOS", "SNOWYSKOG", "PLOT BLUE"]
+    },
+    "collabo": {
+        "title": "Collaborations by Kittybunnypony, Bringing a Fresh Touch to Everyday Life",
+        "items": ["TWL", "QUASH", "CASETIFY", "TWOSOME", "POV", "BREVILLE"],
+        "goTo": "Go to slide {{num}}"
+    },
+    "more": {
+        "title": "Discover Kittybunnypony Throughout Everyday Life",
+        "desc": "Explore the stories of Kittybunnypony as the brand grows through new spaces and diverse projects.",
+        "button": "View More"
+    },
+    "store": {
+        "title": "Offline Shop",
+        "button": "View More",
+        "items": [
+            {
+                "title": "Hapjeong Store",
+                "desc": "In 2015, we opened Maison Kittybunnypony Seoul. Designed around the concept of a home, the space offers visitors the opportunity to explore and experience our diverse range of fabric products."
+            },
+            {
+                "title": "Itaewon Store",
+                "desc": "In 2025, we opened our second location, Kittybunnypony Itaewon. Reflecting the brand's identity, the store brings together a diverse range of products centered around fabrics in one space for visitors to explore and experience."
+            }
+        ]
+    },
+    "footer": {
+        "menus": ["Brand", "Our Work", "Pattern", "Collaboration", "View More", "Store"],
+        "company": "JINJIN INC. KBP® 2008",
+        "email": "info@kittybunnypony.com",
+        "info": "JINJIN INC. | 105-88-13943 | 2015-MAPOSEOUL-0266 | CEO.JINJINKIM | CPO. JINJINKIM | 33-16. Worldcup-ro 5gil. Mapo-gu. Seoul"
+    }
+}
