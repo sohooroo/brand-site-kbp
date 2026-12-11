@@ -1,8 +1,12 @@
 import React from 'react'
 
-const Logo = () => {
+const Logo = ({className=''}) => {
     return (
-        <div>Logo</div>
+        <img
+            src='/images/kbp-logo.svg'
+            alt='Kittybunnypony'
+            className={`logo ${className}`}
+        />
     )
 }
 
