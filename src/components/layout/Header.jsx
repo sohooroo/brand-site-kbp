@@ -27,7 +27,7 @@ const Header = () => {
     }
 
     return (
-        <header>
+        <header className='header'>
             <div className="inner">
                 <Logo className="header-logo"/>
                 <nav>
