@@ -1,0 +1,49 @@
+.pattern .head {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 40px;
+}
+
+.pattern-list {
+    display: flex;
+    justify-content: space-between;
+}
+
+.pattern-item {
+    width: 400px;
+    aspect-ratio: 400 / 515;
+    cursor: pointer;
+}
+
+/* hover 시 투명도 30% 검정 배경 + 패턴 이름 */
+.pattern-item::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.3);
+    opacity: 0;
+    transition: opacity var(--ease);
+}
+
+.pattern-item:hover::after {
+    opacity: 1;
+}
+
+.pattern-item .name {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-size: 20px;
+    letter-spacing: 2px;
+    opacity: 0;
+    transition: opacity var(--ease);
+}
+
+.pattern-item:hover .name {
+    opacity: 1;
+}

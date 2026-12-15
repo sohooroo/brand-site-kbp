@@ -7,7 +7,7 @@
         "play": "Play"
     },
     "header": {
-        "menus": ["Brand", "Our Work", "Pattern", "Collaboration", "View More", "Store"]
+        "menus": ["Brand", "Pattern", "Our Work", "Collaboration", "View More", "Store"]
     },
     "hero": {
         "slides": [
@@ -55,6 +55,7 @@
     },
     "pattern": {
         "title": "Original Patterns",
+        "button": "View More",
         "items": ["RHODOS", "SNOWYSKOG", "PLOT BLUE"]
     },
     "collabo": {
@@ -82,7 +83,7 @@
         ]
     },
     "footer": {
-        "menus": ["Brand", "Our Work", "Pattern", "Collaboration", "View More", "Store"],
+        "menus": ["Brand", "Pattern", "Our Work", "Collaboration", "View More", "Store"],
         "company": "JINJIN INC. KBP® 2008",
         "email": "info@kittybunnypony.com",
         "info": "JINJIN INC. | 105-88-13943 | 2015-MAPOSEOUL-0266 | CEO.JINJINKIM | CPO. JINJINKIM | 33-16. Worldcup-ro 5gil. Mapo-gu. Seoul"

@@ -1,0 +1,30 @@
+.brand .inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.brand .text {
+    max-width: 440px;
+}
+
+.brand .section-title {
+    margin-bottom: 36px;
+}
+
+.brand .desc + .desc {
+    margin-top: 20px;
+}
+
+.brand .pic {
+    flex-shrink: 0;
+    width: 640px;
+    height: 440px;
+    background: var(--gray-bg);
+}
+
+.brand .pic img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}

@@ -6,7 +6,7 @@
         "play": "재생"
     },
     "header": {
-        "menus": ["Brand", "Our Work", "Pattern", "Collaboration", "View More", "Store"]
+        "menus": ["Brand", "Pattern", "Our Work", "Collaboration", "View More", "Store"]
     },
     "hero": {
         "slides": [
@@ -33,6 +33,7 @@
     },
     "pattern": {
         "title": "오리지널 패턴",
+        "button": "더 보기",
         "items": ["RHODOS", "SNOWYSKOG", "PLOT BLUE"]
     },
     "collabo": {
@@ -54,7 +55,7 @@
         ]
     },
     "footer": {
-        "menus": ["Brand", "Our Work", "Pattern", "Collaboration", "View More", "Store"],
+        "menus": ["Brand", "Pattern", "Our Work", "Collaboration", "View More", "Store"],
         "company": "JINJIN INC. KBP® 2008",
         "email": "info@kittybunnypony.com",
         "info": "주식회사 진진인터네셔널 | 105-88-13943 | 2025-서울용산-0994호 | 대표자. 김진진 | 개인정보관리책임자. 김진진 | 서울 용산구 녹사평대로46길 16-3 | 고객센터 070-4687-7330"

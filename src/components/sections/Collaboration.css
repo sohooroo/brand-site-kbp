@@ -1,0 +1,95 @@
+.collabo {
+    --slide-w: 650px;
+    --gap: 120px;
+}
+
+.collabo .head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: auto;
+    margin-bottom: 60px;
+}
+
+.collabo .section-title {
+    max-width: 760px;
+}
+
+.collabo .arrows {
+    display: flex;
+    gap: 12px;
+}
+
+.collabo .btn-square:disabled {
+    opacity: 0.3;
+    cursor: default;
+}
+
+.collabo .btn-square:disabled:hover {
+    border-color: #bdbdbd;
+}
+
+.collabo .viewport {
+    overflow: hidden;
+}
+
+/* 활성 슬라이드가 항상 화면 가운데에 오도록 이동 */
+.collabo .track {
+    display: flex;
+    gap: var(--gap);
+    margin-left: calc(50% - var(--slide-w) / 2);
+    transform: translateX(calc(var(--index) * (var(--slide-w) + var(--gap)) * -1));
+    transition: transform 0.6s ease;
+}
+
+.collabo .slide {
+    flex: 0 0 var(--slide-w);
+}
+
+.collabo .slide button {
+    display: block;
+    width: 100%;
+    padding: 0;
+    border: 0;
+    background: none;
+    color: inherit;
+    text-align: center;
+    cursor: pointer;
+}
+
+.collabo .slide.active button {
+    cursor: default;
+}
+
+.collabo .pic {
+    display: block;
+    height: 450px;
+    overflow: hidden;
+    background: var(--gray-bg);
+}
+
+.collabo .pic img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: grayscale(1);
+    transition: filter 0.6s;
+}
+
+/* 활성화되지 않은 슬라이드: 채도 0%, 이름 숨김 */
+.collabo .name {
+    display: block;
+    margin-top: 30px;
+    font-size: 18px;
+    font-weight: 700;
+    opacity: 0;
+    transition: opacity 0.6s;
+}
+
+.collabo .slide.active .pic img {
+    filter: grayscale(0);
+}
+
+.collabo .slide.active .name {
+    opacity: 1;
+}

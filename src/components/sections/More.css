@@ -1,0 +1,32 @@
+.more {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 460px;
+    background: #222 url(/images/view-more.jpg) center / cover no-repeat;
+    color: #fff;
+    text-align: center;
+}
+
+.more::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.55);
+}
+
+.more .text {
+    position: relative;
+}
+
+.more .section-title {
+    margin: 0;
+    font-size: 36px;
+}
+
+.more .desc {
+    margin: 20px 0 36px;
+    font-size: 15px;
+    color: rgba(255, 255, 255, 0.85);
+}

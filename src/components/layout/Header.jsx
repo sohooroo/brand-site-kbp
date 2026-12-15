@@ -2,8 +2,9 @@ import React from 'react'
 import './Header.css'
 import Logo from '../common/Logo'
 import { useTranslation } from 'react-i18next'
+import { MENU_IDS } from '../../constants'
 
-const menuIds = ["Brand", "Our Work", "Pattern", "Collaboration", "View More", "Store"]
+const menuIds = MENU_IDS
 
 const Header = () => {
 

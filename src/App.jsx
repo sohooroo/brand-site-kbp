@@ -18,10 +18,10 @@ function App() {
       <main>
         <Hero/>
         <Brand/>
-        <More/>
         <Pattern/>
         <Work/>
         <Collaboration/>
+        <More/>
         <Store/>
       </main>
       <Footer/>
