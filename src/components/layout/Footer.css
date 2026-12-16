@@ -38,8 +38,8 @@
 /* 맨 위로 가기 */
 .top-btn {
     position: fixed;
-    right: 30px;
-    bottom: 30px;
+    right: 0;
+    bottom: 60px;
     z-index: 10;
     width: 40px;
     height: 40px;

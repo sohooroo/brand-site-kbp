@@ -5,10 +5,11 @@
 }
 
 .brand .text {
-    max-width: 440px;
+    max-width: 420px;
 }
 
 .brand .section-title {
+    max-width: 400px;
     margin-bottom: 36px;
 }
 

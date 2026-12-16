@@ -2,29 +2,23 @@
     margin-bottom: 40px;
 }
 
-.store-list {
-    display: flex;
-    flex-direction: column;
-    gap: 70px;
-}
-
 .store-item {
-    display: flex;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
     align-items: center;
 }
 
 /* 두 번째 매장은 좌우 반전 */
-.store-item:nth-child(even) {
-    flex-direction: row-reverse;
+.store-item:nth-child(even) .thumb {
+    order: 2;
 }
 
 .store-item .thumb {
-    flex: 0 0 720px;
-    height: 400px;
+    height: 470px;
 }
 
 .store-item .text {
-    flex: 1;
+    max-width: 500px;
     padding: 0 50px;
 }
 

@@ -12,7 +12,7 @@
 }
 
 .collabo .section-title {
-    max-width: 760px;
+    max-width: 670px;
 }
 
 .collabo .arrows {
@@ -37,7 +37,8 @@
 .collabo .track {
     display: flex;
     gap: var(--gap);
-    margin-left: calc(50% - var(--slide-w) / 2);
+    /* 맨 앞 슬라이드의 위치(--start)를 반영해서 화면 가운데 기준으로 배치 */
+    margin-left: calc(50% - var(--slide-w) / 2 + var(--start) * (var(--slide-w) + var(--gap)));
     transform: translateX(calc(var(--index) * (var(--slide-w) + var(--gap)) * -1));
     transition: transform 0.6s ease;
 }
@@ -73,6 +74,7 @@
     height: 100%;
     object-fit: cover;
     filter: grayscale(1);
+    opacity: 0.7;
     transition: filter 0.6s;
 }
 
@@ -87,9 +89,16 @@
 }
 
 .collabo .slide.active .pic img {
+    
     filter: grayscale(0);
+    opacity: 1;
 }
 
 .collabo .slide.active .name {
     opacity: 1;
+}
+
+/* 6번(BREVILLE) 이미지만 크롭 위치 조정 */
+.collabo .slide[data-index="6"] .pic img {
+    object-position: center top;
 }
