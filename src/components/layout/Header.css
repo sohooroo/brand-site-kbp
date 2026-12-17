@@ -4,16 +4,18 @@
     left: 0;
     width: 100%;
     z-index: 10;
-    background: linear-gradient(
+    color: #121212;
+    background-color: #ffffff;
+    /* background: linear-gradient(
         to bottom,
-        rgba(0, 0, 0, 0.8) 0%,
+        rgba(0, 0, 0, 0.8) 10%,
         rgba(0, 0, 0, 0) 100%
-    );
+    ); */
     /* border-bottom: 1px solid transparent; */
-    color: #fff;
+    /* color: #fff; */
 }
 .header-logo {
-    filter: brightness(0) invert(1);
+    /* filter: brightness(0) invert(1); */
     height: 26px;
     width: auto;
 }
@@ -22,16 +24,19 @@
     max-width: var(--header-inner);
     justify-content: space-between;
     align-items: center;
-    height: 80px;
+    height: 70px;
 }
 .gnb {
     display: flex;
     gap: 48px;
 }
+.gnb a {
+    font-weight: 700;
+}
 .header .lang {
     display: flex;
     align-items: center;
-    gap: 14px;
+    gap: 16px;
 }
 .header .lang button {
     border: none;
