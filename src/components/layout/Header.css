@@ -4,20 +4,25 @@
     left: 0;
     width: 100%;
     z-index: 10;
-    color: #121212;
-    background-color: #ffffff;
-    /* background: linear-gradient(
-        to bottom,
-        rgba(0, 0, 0, 0.8) 10%,
-        rgba(0, 0, 0, 0) 100%
-    ); */
-    /* border-bottom: 1px solid transparent; */
-    /* color: #fff; */
+    background-color: transparent;
+    color: #fff;
+    transition: background-color 0.4s, color 0.4s;
 }
 .header-logo {
-    /* filter: brightness(0) invert(1); */
+    filter: brightness(0) invert(1);
     height: 26px;
     width: auto;
+    transition: filter 0.4s;
+}
+
+/* Hero 이후: 흰 배경 + 검정 글자 */
+.header.scrolled {
+    background-color: #fff;
+    color: var(--text);
+}
+
+.header.scrolled .header-logo {
+    filter: brightness(0);
 }
 .header .inner {
     display: flex;
