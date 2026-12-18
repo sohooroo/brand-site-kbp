@@ -9,13 +9,13 @@ const Brand = () => {
     return (
         <section id="brand" className="section brand">
             <div className="inner">
-                <div className="text">
+                <div className="text" data-aos="fade-up" data-aos-duration="1000">
                     <SectionTitle eyebrow="BRAND STORY">{t('brand.title')}</SectionTitle>
                     {desc.map((p, i) => (
                         <p key={i} className="desc">{p}</p>
                     ))}
                 </div>
-                <div className="pic">
+                <div className="pic" data-aos="fade-up" data-aos-delay="400" data-aos-duration="1000">
                     <img src="/images/brand.jpg" alt="" />
                 </div>
             </div>
