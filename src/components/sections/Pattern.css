@@ -15,8 +15,13 @@
     width: 400px;
     aspect-ratio: 400 / 515;
     cursor: pointer;
+    transition: 0.5s;
 }
 
+.pattern-item:hover {
+    border-radius: 50px;
+    transition: border-radius 0.5s;
+}
 /* hover 시 투명도 30% 검정 배경 + 패턴 이름 */
 .pattern-item::after {
     content: "";
