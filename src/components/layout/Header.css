@@ -55,3 +55,16 @@
 .header .lang button:hover {
     opacity: 0.8;
 }
+
+@media (max-width:1240px) {
+    .gnb {
+        gap: 30px;
+    }
+}
+
+@media (max-width:1024px) {
+    .gnb {
+        /* display: none; */
+    }
+
+}

@@ -11,6 +11,32 @@ const Header = () => {
     const { t, i18n } = useTranslation()
 
     const [scrolled, setScrolled] = useState(false)
+    const [isOpen, setIsOpen] = useState(false)
+
+    const closeMenu = () => setIsOpen(false)
+
+    useEffect(()=>{
+        if(!isOpen) return
+
+        const html = document.documentElement
+        html.classList.add('menu-open')
+        
+        const onKeyDown=(e)=>{
+            if(e.key === 'Escape') setIsOpen(false)
+        }
+        const onResize=()=>{
+            if(window.innerWidth > 1024) setIsOpen(false)
+        }
+
+        window.addEventListener('keydown', onKeyDown)
+        window.addEventListener('resize', onResize)
+
+        return ()=>{
+            html.classList.remove('menu-open')
+            window.removeEventListener('keydown', onKeyDown)
+            window.removeEventListener('resize', onResize)
+        }
+    },[isOpen])
 
     // Hero 영역을 지나면 scrolled = true
     useEffect(() => {
@@ -43,7 +69,21 @@ const Header = () => {
         },250)
     }
 
+    const langButtons=(
+        <div className="lang">
+            <button type='button'
+                className={i18n.language == 'ko'? 'active':''}
+                onClick={()=>changeLang('ko')}
+                    >KOR</button>
+            <button type='button'
+                className={i18n.language == 'en'? 'active':''}
+                onClick={()=>changeLang('en')}
+            >ENG</button>
+        </div>
+    )
+
     return (
+        <>
         <header className={scrolled ? 'header scrolled' : 'header'}>
             <div className="inner">
                 <Logo className="header-logo"/>
@@ -56,18 +96,36 @@ const Header = () => {
                         ))}
                     </ul>
                 </nav>
-                <div className="lang">
-                    <button type='button'
-                        className={i18n.language == 'ko'? 'active':''}
-                        onClick={()=>changeLang('ko')}
-                    >KOR</button>
-                    <button type='button'
-                        className={i18n.language == 'en'? 'active':''}
-                        onClick={()=>changeLang('en')}
-                    >ENG</button>
-                </div>
+                {langButtons}
+                <button type='button'
+                    className={isOpen ? 'menu-btn open':'menu-btn'}
+                    aria-label={isOpen ? '메뉴 닫기':'메뉴 열기'}
+                    aria-expanded={isOpen}
+                    onClick={()=>setIsOpen((prev)=>!prev)}
+                >
+                    <span/>
+                    <span/>
+                </button>
             </div>
         </header>
+        <div className={isOpen ? 'm-menu open':'m-menu'}>
+            <ul className="m-gnb">
+                {menus.map((menu, index)=>(
+                    <li key={menuIds[index]} style={{'--i':index}}>
+                        <a href={`#${menuIds[index]}`}
+                        onClick={closeMenu}>
+                            {menu}
+                            <span className='arrow'>→</span>
+                        </a>
+                    </li>
+                ))}
+            </ul>
+            <div className="m-bottom">
+                {langButtons}
+                <small>2026 KITTYBUNNYPONY</small>
+            </div>
+        </div>
+        </>
     )
 }
 
