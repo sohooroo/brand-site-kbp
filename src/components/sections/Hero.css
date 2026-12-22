@@ -127,3 +127,46 @@
     font-size: 13px;
     font-weight: 700;
 }
+
+
+@media (max-width: 1023px) {
+    .hero {
+        height: 720px;
+    }
+    .hero h1 {
+        font-size: 48px;
+    }
+    .hero .text {
+        font-size: 15px;
+    }
+}
+
+@media (max-width: 779px) {
+    .hero {
+        height: 660px;
+    }
+    .hero h1 {
+        font-size: 30px;
+    }
+    .hero .count strong{
+        font-size: 18px;
+    }
+    .hero .bar{
+        margin-left: 0;
+    }
+    .hero .buttons{
+        margin-left: auto;
+    }
+    .hero .buttons button {
+        width: 32px;
+        height: 32px;
+        font-size: 11px;
+    }
+    .hero .buttons button:nth-child(2),
+    .hero .buttons button:nth-child(3) {
+        display: none;
+    }
+    .hero .scroll{
+        display: none;
+    }
+}

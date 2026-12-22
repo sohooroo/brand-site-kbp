@@ -29,3 +29,17 @@
     height: 100%;
     object-fit: cover;
 }
+
+@media (max-width: 1240px){
+    .brand .pic {
+        width: 540px;
+        height: 400px;
+    }
+}
+
+@media (max-width: 1023px) {
+    .brand .pic {
+        width: 440px;
+        height: 340px;
+    }
+}
