@@ -53,3 +53,7 @@
 .pattern-item:hover .name {
     opacity: 1;
 }
+
+@media (max-width: 1023px) {
+    
+}

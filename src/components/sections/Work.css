@@ -29,14 +29,14 @@
 
 .work-item .name {
     display: block;
-    font-size: 22px;
+    font-size: 26px;
     font-weight: 700;
     white-space: nowrap;
 }
 
 .work-item .label {
     display: block;
-    font-size: 12px;
+    font-size: 14px;
     opacity: 0.8;
 }
 
@@ -52,9 +52,20 @@
     transition: opacity 0.4s, max-height 0.4s, margin-top 0.4s;
 }
 
+.work-item:hover .name {
+    font-size: 30px;
+    transition: 0.4s;
+}
+
 .work-item:hover .item-desc {
     max-height: 80px;
     margin-top: 12px;
     opacity: 1;
     transition-delay: 0.15s;
+}
+
+@media (max-width: 1023px) {
+    .work-item .name {
+        font-size: 20px;
+    }
 }

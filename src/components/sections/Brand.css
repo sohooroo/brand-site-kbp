@@ -2,10 +2,12 @@
     display: flex;
     justify-content: space-between;
     align-items: center;
+    gap: 60px;
 }
 
 .brand .text {
-    max-width: 420px;
+    flex-shrink: 0;
+    max-width: 380px;
 }
 
 .brand .section-title {
@@ -18,9 +20,9 @@
 }
 
 .brand .pic {
-    flex-shrink: 0;
-    width: 640px;
-    height: 440px;
+    width: 100%;
+    max-width: 600px;
+    aspect-ratio: 600 / 440;
     background: var(--gray-bg);
 }
 
@@ -30,16 +32,42 @@
     object-fit: cover;
 }
 
-@media (max-width: 1240px){
+/* @media (max-width: 1240px){
     .brand .pic {
         width: 540px;
         height: 400px;
     }
-}
+} */
 
 @media (max-width: 1023px) {
-    .brand .pic {
+    /* .brand .pic {
         width: 440px;
         height: 340px;
+    } */
+    .brand .desc + .desc {
+        margin-top: 16px;
+    }
+}
+
+@media (max-width: 779px) {
+    .brand .inner{
+        flex-direction: column;
+        align-items: stretch;
+    }
+    .brand .text {
+        flex-shrink: 0;
+        max-width: 420px;
+    }
+
+    .brand .section-title {
+        max-width: 330px;
+        margin-bottom: 36px;
+    }
+    .brand .pic {
+                    /* 세로 방향에서 높이가 늘거나 줄지 않게 */
+        width: 100%;
+        max-width: none;
+        height: 440px;           /* 고정 높이 해제 → 비율로 계산 */
+        aspect-ratio: 600 / 440;
     }
 }
