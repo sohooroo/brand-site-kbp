@@ -69,3 +69,111 @@
         font-size: 20px;
     }
 }
+
+/* 토글 버튼은 모바일에서만 보임 */
+.work-item .toggle {
+    display: none;
+}
+
+@media (max-width: 779px) {
+    .work .section-head {
+        margin-bottom: 24px;
+    }
+
+    .work-list {
+        flex-direction: column;
+        gap: 10px;
+        height: auto;
+    }
+
+    /* 가로 확장(hover) 대신 세로 높이로 펼치기 */
+    .work-item,
+    .work-item:hover {
+        flex: none;
+        height: 150px;
+        transition: height 0.5s ease;
+    }
+
+    .work-item.open {
+        height: 325px;
+    }
+
+    .work-item .info {
+        left: 20px;
+        right: 70px;
+        bottom: 36px;
+    }
+
+    .work-item .name {
+        font-size: 18px;
+    }
+
+    .work-item .item-desc {
+        font-size: 13px;
+    }
+
+    /* 터치 기기에서 탭하면 hover가 걸리므로 hover 효과는 끄고, open일 때만 설명 노출 */
+    .work-item:hover .item-desc {
+        max-height: 0;
+        margin-top: 0;
+        opacity: 0;
+    }
+
+    .work-item.open .item-desc {
+        max-height: 80px;
+        margin-top: 10px;
+        opacity: 1;
+        transition-delay: 0.15s;
+    }
+
+    /* + / - 버튼 */
+    .work-item .toggle {
+        position: absolute;
+        right: 10px;
+        bottom: 36px;
+        z-index: 1;
+        display: block;
+        width: 40px;
+        height: 40px;
+        border: 0;
+        background: none;
+    }
+
+    .work-item .toggle .icon {
+        position: relative;
+        display: block;
+        width: 16px;
+        height: 16px;
+        margin: 0 auto;
+    }
+
+    .work-item .toggle .icon::before,
+    .work-item .toggle .icon::after {
+        content: "";
+        position: absolute;
+        background: #fff;
+        transition: transform 0.3s;
+    }
+
+    /* 가로선 */
+    .work-item .toggle .icon::before {
+        left: 0;
+        right: 0;
+        top: 50%;
+        height: 1.5px;
+        margin-top: -0.75px;
+    }
+
+    /* 세로선: 펼쳐지면 사라져서 - 모양이 됨 */
+    .work-item .toggle .icon::after {
+        top: 0;
+        bottom: 0;
+        left: 50%;
+        width: 1.5px;
+        margin-left: -0.75px;
+    }
+
+    .work-item.open .toggle .icon::after {
+        transform: scaleY(0);
+    }
+}

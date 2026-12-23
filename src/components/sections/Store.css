@@ -32,3 +32,45 @@
     margin-bottom: 28px;
     font-size: 16px;
 }
+
+@media (max-width: 779px) {
+    .store .section-head {
+        margin-bottom: 24px;
+    }
+
+    .store-list {
+        gap: 50px;
+    }
+
+    .store-item {
+        grid-template-columns: 1fr;       /* 이미지 위, 텍스트 아래 세로 배치 */
+    }
+
+    /* 두 번째도 이미지가 위로 오도록 order 초기화 */
+    .store-item:nth-child(even) .thumb {
+        order: 0;
+    }
+
+    .store-item .thumb {
+        height: auto;
+        aspect-ratio: 350 / 290;
+    }
+
+    .store-item .text {
+        padding: 20px 0 0;
+    }
+    .store-item:first-child .text {
+        margin-bottom: 60px;
+
+    }
+
+    .store-item h3 {
+        margin-bottom: 14px;
+        font-size: 22px;
+    }
+
+    .store-item .desc {
+        margin-bottom: 20px;
+        font-size: 14px;
+    }
+}

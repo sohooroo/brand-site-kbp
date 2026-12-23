@@ -102,3 +102,32 @@
 .collabo .slide[data-index="6"] .pic img {
     object-position: center top;
 }
+
+@media (max-width: 779px) {
+    .collabo {
+        --slide-w: calc(100vw - 150px);   /* 양옆 슬라이드가 살짝 보이도록 */
+        --gap: 20px;
+    }
+
+    .collabo .head {
+        margin-bottom: 32px;
+    }
+
+    .collabo .arrows {
+        display: none;                   /* 모바일에서는 화살표 없음 */
+    }
+
+    .collabo .viewport {
+        touch-action: pan-y;             /* 세로 스크롤은 브라우저, 가로 스와이프는 코드가 처리 */
+    }
+
+    .collabo .pic {
+        height: auto;
+        aspect-ratio: 250 / 350;
+    }
+
+    .collabo .name {
+        margin-top: 20px;
+        font-size: 16px;
+    }
+}

@@ -30,3 +30,21 @@
     font-size: 15px;
     color: rgba(255, 255, 255, 0.85);
 }
+
+@media (max-width: 779px) {
+    .more {
+        height: 380px;
+        padding: 0 20px;
+    }
+
+    .more .section-title {
+        font-size: 24px;
+        line-height: 1.4;
+    }
+
+    .more .desc {
+        margin: 16px 0 28px;
+        font-size: 14px;
+        word-break: keep-all;
+    }
+}

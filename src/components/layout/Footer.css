@@ -56,3 +56,37 @@
     opacity: 1;
     visibility: visible;
 }
+
+@media (max-width: 779px) {
+    .footer {
+        padding: 50px 0 40px;
+    }
+
+    .footer-logo {
+        height: 26px;
+    }
+
+    .footer-menu {
+        flex-direction: column;        /* 메뉴 세로 배치 */
+        gap: 16px;
+        margin: 32px 0;
+        font-size: 16px;
+        font-weight: 500;
+    }
+
+    .footer .company a {
+        display: block;                /* 이메일은 다음 줄로 */
+        margin: 2px 0 0;
+    }
+
+    .footer .info {
+        margin-top: 16px;
+    }
+
+    .top-btn {
+        right: 0;
+        bottom: 30px;
+        width: 36px;
+        height: 36px;
+    }
+}

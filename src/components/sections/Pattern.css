@@ -57,3 +57,35 @@
 @media (max-width: 1023px) {
     
 }
+
+@media (max-width: 779px) {
+    .pattern .head {
+        margin-bottom: 24px;
+    }
+
+    .pattern-list {
+        justify-content: flex-start;
+        gap: 20px;
+        margin-right: -20px;       /* 오른쪽 화면 끝까지 확장 (inner 패딩만큼) */
+        padding-right: 20px;       /* 마지막 이미지 뒤 여백 */
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        scrollbar-width: none;
+    }
+
+    .pattern-list::-webkit-scrollbar {
+        display: none;
+    }
+
+    .pattern-item {
+        flex: 0 0 90%;             /* 다음 이미지가 살짝 보이도록 */
+        width: auto;
+        aspect-ratio: 314 / 388;
+        scroll-snap-align: start;
+    }
+
+    .pattern-item:hover {
+    border-radius: 0;
+    transition: none;
+}
+}
