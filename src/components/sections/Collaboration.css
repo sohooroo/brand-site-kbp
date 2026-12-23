@@ -105,7 +105,7 @@
 
 @media (max-width: 779px) {
     .collabo {
-        --slide-w: calc(100vw - 150px);   /* 양옆 슬라이드가 살짝 보이도록 */
+        --slide-w: calc(100vw - 120px);   /* 양옆 슬라이드가 살짝 보이도록 */
         --gap: 20px;
     }
 
@@ -123,7 +123,7 @@
 
     .collabo .pic {
         height: auto;
-        aspect-ratio: 250 / 350;
+        aspect-ratio: 294 / 398;
     }
 
     .collabo .name {

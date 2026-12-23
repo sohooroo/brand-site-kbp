@@ -64,11 +64,11 @@
     transition-delay: 0.15s;
 }
 
-@media (max-width: 1023px) {
+/* @media (max-width: 1023px) {
     .work-item .name {
         font-size: 20px;
     }
-}
+} */
 
 /* 토글 버튼은 모바일에서만 보임 */
 .work-item .toggle {
@@ -95,17 +95,21 @@
     }
 
     .work-item.open {
-        height: 325px;
+        height: 340px;
     }
 
     .work-item .info {
         left: 20px;
         right: 70px;
-        bottom: 36px;
+        bottom: 50px;
     }
 
     .work-item .name {
         font-size: 18px;
+    }
+    .work-item:hover .name {
+        font-size: 18px;
+        transition: 0.4s;
     }
 
     .work-item .item-desc {
@@ -130,7 +134,7 @@
     .work-item .toggle {
         position: absolute;
         right: 10px;
-        bottom: 36px;
+        bottom: 54px;
         z-index: 1;
         display: block;
         width: 40px;
