@@ -20,8 +20,26 @@
 }
 
 .brand .pic {
-    flex: 1 1 0;            /* 텍스트를 뺀 남은 가로 공간을 차지 */
-    min-width: 400px;           /* 내용 때문에 줄어들지 못하는 현상 방지 */
+    position: relative;
+    width: 100%;
+    max-width: 600px;
+    min-width: 0;
+    aspect-ratio: 600 / 440;
+    overflow: hidden;
+    background: var(--gray-bg);
+}
+
+.brand .pic img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* .brand .pic {
+    flex: 1 1 0;
+    min-width: 400px;
     max-width: 600px;
 }
 
@@ -29,23 +47,13 @@
     display: block;
     width: 100%;
     height: auto;
-    aspect-ratio: 600 / 440;   /* 가로가 정해지면 세로는 자동으로 계산 */
+    aspect-ratio: 600 / 440;
     object-fit: cover;
     background: var(--gray-bg);
-}
-
-/* @media (max-width: 1240px){
-    .brand .pic {
-        width: 540px;
-        height: 400px;
-    }
 } */
 
+
 @media (max-width: 1023px) {
-    /* .brand .pic {
-        width: 440px;
-        height: 340px;
-    } */
     .brand .desc + .desc {
         margin-top: 16px;
     }

@@ -103,6 +103,12 @@
     object-position: center top;
 }
 
+@media (max-width: 1023px) {
+    .collabo .section-title {
+        max-width: 550px;
+    }
+}
+
 @media (max-width: 779px) {
     .collabo {
         --slide-w: calc(100vw - 120px);   /* 양옆 슬라이드가 살짝 보이도록 */

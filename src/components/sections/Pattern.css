@@ -82,6 +82,7 @@
         width: auto;
         aspect-ratio: 314 / 388;
         scroll-snap-align: start;
+        cursor: grab
     }
 
     .pattern-item:hover {
