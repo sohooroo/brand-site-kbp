@@ -37,7 +37,7 @@
         "items": ["RHODOS", "SNOWYSKOG", "PLOT BLUE"]
     },
     "collabo": {
-        "title": "익숙한 일상에 새로운 감각을 더하는 키티버니포니의 콜라보 제품",
+        "title": "익숙한 일상에\n새로운 감각을 더하는\n키티버니포니의 콜라보 제품",
         "items": ["TWL", "QUASH", "CASETIFY", "TWOSOME", "POV", "BREVILLE"],
         "goTo": "{{num}}번 슬라이드로"
     },

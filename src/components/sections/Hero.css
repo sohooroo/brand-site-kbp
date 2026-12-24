@@ -169,4 +169,9 @@
     .hero .scroll{
         display: none;
     }
+
+    .hero .bg:nth-child(2) {
+        background-size: 900px auto;
+        background-position: center;
+    }
 }

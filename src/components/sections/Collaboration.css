@@ -105,7 +105,7 @@
 
 @media (max-width: 1023px) {
     .collabo .section-title {
-        max-width: 550px;
+        max-width: 540px;
     }
 }
 
@@ -135,5 +135,10 @@
     .collabo .name {
         margin-top: 20px;
         font-size: 16px;
+    }
+
+    .collabo .section-title {
+        white-space: pre-line;   /* \n을 실제 줄바꿈으로 표시 */
+        /* font-size: 24px; */
     }
 }
